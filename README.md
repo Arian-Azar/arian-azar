@@ -51,3 +51,6 @@ A complete university registration and course-flow automation platform for Islam
 ---
 
 *"Secure engineering is not an option — it's a responsibility."*
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,10:161B22,30:21262D,50:30363D,70:484F58,100:6E7681&height=120&section=footer&text=Keep%20Building%2C%20Keep%20Securing&fontSize=22&fontColor=FFFFFF&animation=fadeIn&fontAlignY=75" />
+</p>
