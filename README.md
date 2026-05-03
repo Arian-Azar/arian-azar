@@ -1,118 +1,53 @@
-<pre align="center">
-█████╗ ██████╗ ██╗ █████╗ ███╗   ██╗     
-██╔══██╗██╔══██╗██║██╔══██╗████╗  ██║    
-███████║██████╔╝██║███████║██╔██╗ ██║    
-██╔══██║██╔══██╗██║██╔══██║██║╚██╗██║    
-██║  ██║██║  ██║██║██║  ██║██║ ╚████║    
-╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ 
-</pre>
-
-<h1 align="center">Arian Azarnioshe</h1>
-<h3 align="center">Backend Engineer • DevSecOps Practitioner • Security Researcher</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?center=true&vCenter=true&width=550&lines=Backend+Engineer;Django+%26+Python+Developer;DevSecOps+%7C+CI%2FCD+Security;Linux+%26+Infrastructure;Application+Security+Learner;Building+Secure+Systems..." />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,10:161B22,30:21262D,50:30363D,70:484F58,100:6E7681&height=200&section=header&text=ARIAN%20AZARNIOSHE&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Network%20Security%20•%20Backend%20Engineer%20•%20Linux&descAlignY=55&descSize=16" />
 </p>
 
 ---
 
-## 🧩 About Me
+### About
 
-I build secure and scalable backend systems with a strong focus on **security-driven engineering**, **automation**, and **high-reliability infrastructure**.
+<p >Backend engineer and network security student. I build secure, resilient infrastructure at the intersection of system-level Linux, backend architecture, and network security design.
+M.Sc. Network & Infrastructure Security — In Progress
+Backend Engineering — Django · Python · PostgreSQL
+Operating Systems — Linux (Ubuntu / Debian / Arch)
+Security Focus — Hardening · Monitoring · Secure Architecture</p>
 
-- 🎓 Computer Engineering Student  
-- 🛡 Focused on **Application Security**, **DevSecOps**, and **Secure Backend Development**  
-- 🐍 Experienced with **Python · Django · DRF**  
-- 🐧 Strong Linux mindset (system-level understanding)  
-- 🔄 Obsessed with CI/CD pipelines & secure automation  
-- 🌐 Love building real-world production systems  
 
-⚡ *“Secure engineering is not an option — it's a responsibility.”*
+### Stack
 
----
-
-## ⚙️ Tech Expertise
-
-### **Backend Engineering**
-- Python · Django · Django REST  
-- API Security Standards (JWT, RBAC, OWASP API Top 10)  
-- Database Design (PostgreSQL, SQLite)  
-
-### **DevSecOps & Automation**
-- CI/CD Hardening (GitHub Actions)  
-- SAST / DAST / Dependency Scanning  
-- Docker Security Practices  
-- Reverse Proxy (Nginx) + Gunicorn Hardening  
-
-### **Systems & Infra**
-- Linux (Ubuntu/Debian/Arch)  
-- Containers · Virtualization  
-- Monitoring pipelines  
-- SSH Hardening, Linux Security  
+`Python` `Django` `Django REST` `PostgreSQL`  
+`Docker` `Nginx` `Gunicorn` `Linux`  
+`GitHub Actions` `SAST` `JWT` `RBAC`  
+`SSH Hardening` `Network Security` `CI/CD Security`
 
 ---
 
-# 🛰 Featured Project — Daneshjoyar University Portal
+### Featured Project
 
-### 🔗 Live Website  
-**https://daneshjoyar.com/**
+**[Daneshjoyar University Portal](https://daneshjoyar.com)** — `In Production`
 
-### 📝 Description  
-A university registration and course-flow automation platform built with:
+A complete university registration and course-flow automation platform for Islamic Azad University.
 
-- **Django Backend**  
-- **PostgreSQL Database**  
-- **Role-Based Access Control (RBAC)**  
-- **Secure Authentication Layer**  
-- Modular backend architecture  
-- Production-ready deployment (Nginx + Gunicorn)
+- Role-Based Access Control
+- Secure authentication layer
+- Nginx + Gunicorn hardened deployment
+- PostgreSQL · Django · Django REST Framework
 
-> A real-world academic system for Islamic Azad University — built to handle student workflows with reliability and security in mind.
+### Metrics
 
----
-
-## 📁 Projects & Deployments
-
-| Project | Type | Status |
-|--------|------|--------|
-| **Daneshjoyar University Portal** | Full Backend System | ✅ Production |
-| **Personal Portfolio Website** | Backend + Security | 🔄 In Development |
-| **API Security Lab** | Research Project | 🚧 Building |
-| *More Coming…* | | |
-
----
-
-# 📈 GitHub Activity (Dynamic)
-
-### 🔥 Commits Overview
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Arian2i&theme=react-dark&hide_border=true" />
-</p>
-
-### 📊 Statistics & Languages
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Arian2i&show_icons=true&theme=tokyonight" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arian2i&layout=compact&theme=tokyonight" height="160" />
-</p>
-
-### 🔥 Contribution Streak
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Arian2i&theme=tokyonight" />
+  <img src="https://komarev.com/ghpvc/?username=Arian2i&color=58A6FF&style=flat-square&label=Visitors" />
+  <img src="https://img.shields.io/github/followers/Arian2i?style=flat-square&color=58A6FF&labelColor=0D1117&label=Followers" />
 </p>
 
 ---
 
-## 🔗 Contact
+### Contact
 
-- **Email:** `aryanazarnioshe@gmail.com`  
-- **GitHub:** https://github.com/Arian2i  
-- **LinkedIn:** https://www.linkedin.com/in/arian-azarnioshe-a5228230a  
-- **Website:** *(coming soon)*  
-
----
-
-
+- **Email:** `aryanazarnioshe@gmail.com`
+- **LinkedIn:** [arian-azarnioshe](https://www.linkedin.com/in/arian-azarnioshe-a5228230a)
+- **GitHub:** [Arian2i](https://github.com/Arian2i)
 
 ---
 
-⭐ *Thank you for visiting — Keep building, keep securing.*  
+*"Secure engineering is not an option — it's a responsibility."*
