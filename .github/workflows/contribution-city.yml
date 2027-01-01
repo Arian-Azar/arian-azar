@@ -1,0 +1,95 @@
+
+name: Update Contribution Cities
+
+on:
+  schedule:
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-city
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Detect years
+        id: years
+        run: |
+          CURRENT_YEAR=$(date -u +%Y)
+          PREVIOUS_YEAR=$((CURRENT_YEAR - 1))
+
+          echo "current=$CURRENT_YEAR" >> "$GITHUB_OUTPUT"
+          echo "previous=$PREVIOUS_YEAR" >> "$GITHUB_OUTPUT"
+
+      - name: Create assets directory
+        run: mkdir -p assets
+
+      - name: Generate current year city
+        env:
+          YEAR: ${{ steps.years.outputs.current }}
+        run: |
+          curl -fLsS --retry 3 --retry-delay 5 \
+          "https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=Arian2i&year=${YEAR}&theme=custom&colors=0b1714,0b3b32,087f68,10b99a,79f2d0&width=1200&height=700&stats=true&credit=true" \
+          -o assets/contributions-current.svg
+
+      - name: Generate previous year city
+        env:
+          YEAR: ${{ steps.years.outputs.previous }}
+        run: |
+          curl -fLsS --retry 3 --retry-delay 5 \
+          "https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=Arian2i&year=${YEAR}&theme=custom&colors=0b1714,0b3b32,087f68,10b99a,79f2d0&width=1200&height=700&stats=true&credit=true" \
+          -o assets/contributions-previous.svg
+
+      - name: Update README year labels
+        env:
+          CURRENT_YEAR: ${{ steps.years.outputs.current }}
+          PREVIOUS_YEAR: ${{ steps.years.outputs.previous }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import re
+
+          path = "README.md"
+
+          with open(path, "r", encoding="utf-8") as f:
+              content = f.read()
+
+          current = os.environ["CURRENT_YEAR"]
+          previous = os.environ["PREVIOUS_YEAR"]
+
+          content = re.sub(
+              r"<!-- CURRENT_YEAR -->.*?<!-- /CURRENT_YEAR -->",
+              f"<!-- CURRENT_YEAR -->{current}<!-- /CURRENT_YEAR -->",
+              content
+          )
+
+          content = re.sub(
+              r"<!-- PREVIOUS_YEAR -->.*?<!-- /PREVIOUS_YEAR -->",
+              f"<!-- PREVIOUS_YEAR -->{previous}<!-- /PREVIOUS_YEAR -->",
+              content
+          )
+
+          with open(path, "w", encoding="utf-8") as f:
+              f.write(content)
+          PY
+
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add README.md assets/
+
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update contribution cities"
+            git push
+          fi
