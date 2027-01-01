@@ -1,14 +1,14 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020604,35:071A10,70:0B2D19,100:00FF88&height=220&section=header&text=ARIAN%20AZARNIOSHE&fontSize=43&fontColor=00FF88&fontAlignY=37&desc=NETWORK%20SECURITY%20%2F%2F%20BACKEND%20ENGINEERING%20%2F%2F%20LINUX&descSize=13&descColor=C9F7D9&descAlignY=57&animation=fadeIn" alt="Terminal themed header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020604,30:071A10,70:0B3D32,100:00FFAA&height=230&section=header&text=ARIAN%20AZARNIOSHE&fontSize=44&fontColor=8BFFD1&fontAlignY=36&desc=NETWORK%20SECURITY%20%2F%2F%20BACKEND%20ENGINEERING%20%2F%2F%20LINUX&descSize=13&descColor=C9F7D9&descAlignY=57&animation=fadeIn" alt="Arian profile header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2800&pause=900&color=00FF88&center=true&vCenter=true&width=650&lines=%24+whoami;Network+Security+%26+Backend+Engineer;%24+cat+mission.txt;Building+secure+and+reliable+systems...;%24+sudo+make+it+secure" alt="Terminal typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2800&pause=900&color=00FFAA&center=true&vCenter=true&width=700&lines=%24+whoami;Network+Security+%26+Backend+Engineer;%24+cat+mission.txt;Building+secure+and+reliable+systems...;%24+sudo+make+it+secure" alt="Terminal animation"/>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Arian2i-00FF88?style=flat-square&logo=github&logoColor=white&labelColor=101820)](https://github.com/Arian2i)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/arian-azarnioshe-a5228230a)
-[![Visitors](https://komarev.com/ghpvc/?username=Arian2i&color=00FF88&style=flat-square&label=PROFILE+VISITORS)](https://github.com/Arian2i)
+[![GitHub](https://img.shields.io/badge/GitHub-Arian2i-00FFAA?style=for-the-badge&logo=github&logoColor=white&labelColor=101820)](https://github.com/Arian2i)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/arian-azarnioshe-a5228230a)
+[![Visitors](https://komarev.com/ghpvc/?username=Arian2i&color=00FFAA&style=for-the-badge&label=VISITORS)](https://github.com/Arian2i)
 
 </div>
 
@@ -24,7 +24,8 @@ Role        : Computer Engineering Student
 Focus       : Network Security & Backend Engineering
 Environment : Linux / Networking / Infrastructure
 Primary     : Python & Django
-Mission     : Build, Secure, Automate.
+Mission     : Build. Secure. Automate.
+Status      : Always Learning...
 ```
 
 I am a backend developer and computer engineering student focused on network security, Linux infrastructure, and secure application architecture.
@@ -36,8 +37,10 @@ I enjoy understanding how systems work, engineering reliable backend services, a
 [+] Network Infrastructure
 [+] Linux Administration
 [+] Security Engineering
-[+] DevOps Exploration
+[+] DevOps & Automation
 ```
+
+---
 
 ## `02` // TECHNICAL ARSENAL
 
@@ -71,7 +74,7 @@ I enjoy understanding how systems work, engineering reliable backend services, a
 <br/>
 
 ![Networking](https://img.shields.io/badge/Computer_Networks-0B7285?style=flat-square)
-![Network Security](https://img.shields.io/badge/Network_Security-00FF88?style=flat-square&logoColor=black)
+![Network Security](https://img.shields.io/badge/Network_Security-00FF88?style=flat-square)
 ![Linux Hardening](https://img.shields.io/badge/Linux_Hardening-355E3B?style=flat-square)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens)
 ![RBAC](https://img.shields.io/badge/RBAC-475569?style=flat-square)
@@ -79,11 +82,13 @@ I enjoy understanding how systems work, engineering reliable backend services, a
 
 </details>
 
+---
+
 ## `03` // DEPLOYED PROJECTS
 
-### [Daneshjoyar University Portal](https://daneshjoyar.com)
+### <a href="https://daneshjoyar.com">Daneshjoyar University Portal</a>
 
-`STATUS: IN PRODUCTION`
+<kbd>IN PRODUCTION</kbd>
 
 A university registration and course-flow automation platform developed for Islamic Azad University.
 
@@ -100,7 +105,7 @@ A university registration and course-flow automation platform developed for Isla
 
 ### NetworkPredict AI
 
-`STATUS: DEVELOPMENT`
+<kbd>IN DEVELOPMENT</kbd>
 
 An intelligent network traffic forecasting and analytics platform.
 
@@ -115,14 +120,54 @@ An intelligent network traffic forecasting and analytics platform.
 
 [Explore Source Code](https://github.com/Arian-Azar/networkpredict-backend)
 
-## `04` // CURRENT OPERATIONS
+---
+
+## `04` // CONTRIBUTION CITY
+
+<div align="center">
+
+### CURRENT YEAR // <!-- CURRENT_YEAR -->2027<!-- /CURRENT_YEAR -->
+
+<sub>BUILDING THE FUTURE — ONE CONTRIBUTION AT A TIME</sub>
+
+<img width="100%" src="./assets/contributions-current.svg" alt="Current year 3D GitHub contribution city"/>
+
+<br/>
+
+### PREVIOUS YEAR // <!-- PREVIOUS_YEAR -->2026<!-- /PREVIOUS_YEAR -->
+
+<sub>EVERY COMMIT BUILDS A LEGACY</sub>
+
+<img width="100%" src="./assets/contributions-previous.svg" alt="Previous year 3D GitHub contribution city"/>
+
+</div>
+
+---
+
+## `05` // GITHUB MONITORING
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Arian2i&show_icons=true&hide_border=true&bg_color=071A16&title_color=00FFAA&icon_color=00FFAA&text_color=C9F7D9&ring_color=00FFAA" alt="GitHub statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arian2i&layout=compact&hide_border=true&bg_color=071A16&title_color=00FFAA&text_color=C9F7D9" alt="Top languages"/>
+
+<br/>
+
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=Arian2i&theme=dark&hide_border=true&background=071A16&ring=00FFAA&fire=00FFAA&currStreakLabel=00FFAA" alt="Contribution streak"/>
+
+</div>
+
+---
+
+## `06` // CURRENT OPERATIONS
 
 ```bash
 root@arian:~$ cat current_operations.txt
 ```
 
 | Area | Current Focus |
-|---|---|
+|:---|:---|
 | Networking | CCNA |
 | Windows Infrastructure | MCSA |
 | Linux | System Administration |
@@ -130,26 +175,16 @@ root@arian:~$ cat current_operations.txt
 | DevOps | Docker & Automation |
 | Language | English / Academic Preparation |
 
-## `05` // GITHUB MONITORING
+---
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Arian2i&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF88&icon_color=00FF88&text_color=C9D1D9" alt="GitHub statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arian2i&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF88&text_color=C9D1D9" alt="Top programming languages"/>
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=Arian2i&theme=dark&hide_border=true&background=0D1117&ring=00FF88&fire=00FF88&currStreakLabel=00FF88" alt="GitHub contribution streak"/>
-
-</div>
-
-## `06` // CONNECTION ESTABLISHED
+## `07` // CONNECTION ESTABLISHED
 
 ```bash
 root@arian:~$ connect --professional
 ```
 
 | Channel | Address |
-|---|---|
+|:---|:---|
 | Email | [aryanazarnioshe@gmail.com](mailto:aryanazarnioshe@gmail.com) |
 | LinkedIn | [arian-azarnioshe](https://www.linkedin.com/in/arian-azarnioshe-a5228230a) |
 | GitHub | [Arian2i](https://github.com/Arian2i) |
@@ -158,10 +193,12 @@ root@arian:~$ connect --professional
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,50:0B2D19,100:020604&height=120&section=footer&text=SECURE%20BY%20DESIGN.&fontSize=22&fontColor=FFFFFF&fontAlignY=70" width="100%" alt="Terminal footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFAA,50:0B2D19,100:020604&height=130&section=footer&text=SECURE%20BY%20DESIGN.&fontSize=24&fontColor=FFFFFF&fontAlignY=70" alt="Terminal footer"/>
 
 **`[ SYSTEM MESSAGE ]`**
 
 *Understand the system. Secure the architecture. Build the future.*
+
+<sub>Designed with precision. Powered by curiosity.</sub>
 
 </div>
