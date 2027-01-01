@@ -1,3 +1,9 @@
+<a href="https://arian-azar.github.io/Arian-Azar/">
+  <img src="preview.png" alt="Interactive liquid glass profile of Arian Azarnioshe" width="100%">
+</a>
+
+<p align="center"><a href="https://arian-azar.github.io/Arian-Azar/"><b>Open the live version</b></a></p>
+
 # Arian Azarnioshe
 
 **Computer Engineering Student | Backend Developer | Network Security Enthusiast**
@@ -23,6 +29,8 @@ I enjoy building reliable backend systems, working with network technologies, an
 
 ### Programming Languages
 - Python
+- Rust
+- c++
 - JavaScript
 - SQL
 
@@ -32,17 +40,21 @@ I enjoy building reliable backend systems, working with network technologies, an
 - REST APIs
 - Authentication & Authorization
 - PostgreSQL
+- Redis
 
 ### Infrastructure & Systems
 - Linux
-- Ubuntu
+- Red Hat
 - Debian
+- Kali, Arch
 - Docker
 - Nginx
 - Git & GitHub
 
 ### Networking & Security
-- Computer Networking
+- Windows Server Administration
+- Linux System Administration
+- Network & Application Security
 - Network Security
 - Linux Hardening
 - JWT
@@ -51,48 +63,10 @@ I enjoy building reliable backend systems, working with network technologies, an
 
 ---
 
-## Projects
-
-### [Daneshjoyar University Portal](https://daneshjoyar.com)
-
-**Status: Production**
-
-A university registration and course management platform developed for Islamic Azad University.
-
-**Technologies:**
-- Python & Django
-- Django REST Framework
-- PostgreSQL
-- Nginx
-- Gunicorn
-
-**Focus:** Backend architecture, authentication, access control, and production deployment.
-
-### NetworkPredict AI
-
-**Status: In Development**
-
-An intelligent network traffic forecasting and analytics platform designed to analyze network traffic and predict future network conditions.
-
-**Technologies:**
-- Python
-- Django REST Framework
-- PostgreSQL
-- Docker
-- Scikit-learn
-
-[View Source Code](https://github.com/Arian-Azar/networkpredict-backend)
-
----
-
 ## Currently Learning
 
-- CCNA & Advanced Networking
-- Windows Server Administration
-- Linux System Administration
-- Network & Application Security
+- CCNP & Advanced Networking
 - Docker & DevOps
-- English Language
 
 ---
 

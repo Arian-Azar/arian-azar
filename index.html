@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>arian-azar / README.md</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:search" content="A GitHub profile README preview window for Arian Azarnioshe, styled as iOS 18 liquid glass. It has macOS-style traffic lights, Preview and Code tabs, a contribution city, stat cards, project cards, and a button that imports languages and repositories from GitHub. Similar to a GitHub profile README generator.">
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url("fonts/bricolage.woff2") format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url("fonts/jbmono-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url("fonts/jbmono-500.woff2") format("woff2");font-weight:500;font-display:swap}
+:root{
+  color-scheme: dark;
+  --ink:#eafff8;
+  --ink-2:rgba(234,255,248,.68);
+  --ink-3:rgba(234,255,248,.42);
+  --mint:#5eead4;
+  --violet:#a78bfa;
+  --sky:#38bdf8;
+  --line:rgba(255,255,255,.16);
+  --display:"Bricolage Grotesque",-apple-system,"SF Pro Display","Segoe UI",system-ui,sans-serif;
+  --text:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{
+  font-family:var(--text);color:var(--ink);background:#04100f;
+  display:flex;align-items:center;justify-content:center;
+  padding:max(20px,env(safe-area-inset-top)) 20px max(20px,env(safe-area-inset-bottom));
+  overflow:hidden;
+}
+
+/* Backdrop: the glass needs colour behind it to refract */
+.bg{position:fixed;inset:0;z-index:0;overflow:hidden;background:radial-gradient(120% 90% at 50% 0%,#0b2a27 0%,#05110f 55%,#03080c 100%)}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.75;animation:drift 26s ease-in-out infinite alternate}
+.o1{width:46vmax;height:46vmax;left:-12vmax;top:-14vmax;background:#14b8a6}
+.o2{width:38vmax;height:38vmax;right:-10vmax;top:18vh;background:#6366f1;opacity:.5;animation-duration:32s}
+.o3{width:34vmax;height:34vmax;left:18vw;bottom:-18vmax;background:#22c55e;opacity:.42;animation-duration:38s}
+.o4{width:22vmax;height:22vmax;right:22vw;bottom:8vh;background:#0ea5e9;opacity:.35;animation-duration:29s}
+@keyframes drift{to{transform:translate3d(6vw,5vh,0) scale(1.12)}}
+
+/* Liquid glass */
+.glass{
+  position:relative;isolation:isolate;
+  background:linear-gradient(145deg,rgba(255,255,255,.17) 0%,rgba(255,255,255,.05) 45%,rgba(255,255,255,.09) 100%);
+  -webkit-backdrop-filter:blur(26px) saturate(190%) brightness(1.08);
+  backdrop-filter:blur(26px) saturate(190%) brightness(1.08);
+  border:1px solid rgba(255,255,255,.14);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255,255,255,.55),
+    inset 0 -1px 0 rgba(255,255,255,.08),
+    inset 1px 0 0 rgba(255,255,255,.14),
+    inset 0 0 28px rgba(255,255,255,.05),
+    0 18px 50px -12px rgba(0,0,0,.55);
+}
+.glass::before{ /* specular sheen */
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;
+  background:
+    radial-gradient(90% 70% at 12% -10%,rgba(255,255,255,.30),transparent 55%),
+    radial-gradient(60% 50% at 100% 110%,rgba(94,234,212,.18),transparent 60%);
+}
+
+/* Window */
+.window{
+  position:relative;z-index:1;width:min(820px,100%);height:min(920px,100%);
+  border-radius:34px;display:flex;flex-direction:column;overflow:hidden;
+  box-shadow:
+    inset 0 1.5px 0 rgba(255,255,255,.6),inset 0 0 0 1px rgba(255,255,255,.06),
+    0 40px 120px -20px rgba(0,0,0,.75),0 0 0 1px rgba(0,0,0,.4);
+}
+.titlebar{
+  display:flex;align-items:center;gap:14px;padding:14px 20px;
+  border-bottom:1px solid var(--line);background:rgba(255,255,255,.04);
+  font-size:13px;flex:none;
+}
+.lights{display:flex;gap:8px}
+.lights i{width:13px;height:13px;border-radius:50%;display:block;box-shadow:inset 0 1px 1px rgba(255,255,255,.5),inset 0 -1px 2px rgba(0,0,0,.25)}
+.lights i:nth-child(1){background:#ff5f57}
+.lights i:nth-child(2){background:#febc2e}
+.lights i:nth-child(3){background:#28c840}
+.gh{width:20px;height:20px;fill:var(--ink)}
+.path{display:flex;align-items:center;gap:8px;min-width:0;color:var(--ink-2);white-space:nowrap}
+.path b{color:var(--ink);font-weight:600}
+.mini-av{width:20px;height:20px;border-radius:50%;background:linear-gradient(135deg,var(--mint),var(--sky)) center/cover;flex:none}
+.tabs{margin-left:auto;display:flex;align-items:center;gap:4px;padding:3px;border-radius:999px;background:rgba(0,0,0,.22);box-shadow:inset 0 1px 2px rgba(0,0,0,.35)}
+.tab{
+  appearance:none;border:0;background:none;color:var(--ink-3);font:600 12.5px var(--text);
+  padding:6px 14px;border-radius:999px;cursor:pointer;transition:background .25s,color .25s,box-shadow .25s;
+}
+.tab[aria-selected="true"]{
+  color:var(--ink);background:rgba(255,255,255,.2);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 2px 8px rgba(0,0,0,.25);
+}
+.tab:focus-visible,.btn:focus-visible,a:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+.dots{color:var(--ink-3);letter-spacing:2px;font-weight:700;padding-left:4px}
+
+.scroll{flex:1;overflow:auto;padding:26px 28px 40px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.25) transparent}
+.view[hidden]{display:none}
+
+/* README content */
+.card{border-radius:26px;padding:18px}
+h2.sec{
+  font:700 25px/1.2 var(--display);letter-spacing:-.01em;margin:34px 0 14px;padding-bottom:10px;
+  border-bottom:1px solid var(--line);
+}
+h3.sub{font:700 15px var(--display);color:var(--mint);margin:18px 0 8px}
+p.lead{color:var(--ink-2);line-height:1.6;font-size:15px;margin-top:14px;max-width:68ch}
+
+/* hero */
+.hero{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.av{width:88px;height:88px;border-radius:50%;flex:none;display:grid;place-items:center;font:800 30px var(--display);
+  background:linear-gradient(135deg,#14b8a6,#0ea5e9) center/cover;border:2px solid rgba(255,255,255,.55);
+  box-shadow:inset 0 2px 6px rgba(255,255,255,.4),0 8px 24px rgba(0,0,0,.4)}
+.hero-main{flex:1;min-width:220px}
+.handle{font-size:12.5px;color:#9ff5e6;font-weight:600;margin-bottom:6px;text-shadow:0 1px 6px rgba(0,0,0,.35)}
+.name{font:800 clamp(30px,5vw,44px)/1.02 var(--display);letter-spacing:-.02em;margin:0 0 4px}
+.role{font-size:12.5px;color:var(--ink-2)}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.pill{
+  font-size:11.5px;font-weight:600;padding:5px 14px;border-radius:999px;color:var(--ink);
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);box-shadow:inset 0 1px 0 rgba(255,255,255,.35);
+}
+.pill.new,.chip.new{animation:pop .9s ease-out;border-color:var(--mint);box-shadow:0 0 0 3px rgba(94,234,212,.25),inset 0 1px 0 rgba(255,255,255,.35)}
+@keyframes pop{from{transform:scale(.6);opacity:0}60%{transform:scale(1.08)}to{transform:scale(1);opacity:1}}
+.total{text-align:center;padding:0 10px}
+.total .n{font:800 46px/1 var(--display);color:var(--mint)}
+.total .l{font-size:11px;color:var(--mint);margin-top:4px}
+
+/* city */
+.city{padding:18px 20px 14px}
+.city-meta{position:absolute;left:22px;top:20px;z-index:2}
+.city-meta .big{font:800 34px/1 var(--display)}
+.city-meta .t{font-size:12.5px;color:var(--ink-2);margin-top:2px}
+.city-meta .s{font-size:12px;color:var(--ink-3);margin-top:10px;line-height:1.5}
+.city svg{display:block;width:100%;height:auto;min-height:250px;margin-top:56px}
+.city-foot{font-size:11.5px;color:var(--ink-3);text-align:center;margin-top:8px}
+.face-t{fill:#7af0dc}.face-l{fill:#2da894}.face-r{fill:#1c7c6e}
+.tile{fill:rgba(94,234,212,.09);stroke:rgba(94,234,212,.22);stroke-width:.6}
+
+/* stats */
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat{border-radius:20px;padding:14px 14px 16px}
+.stat .k{font-size:12px;font-weight:700;color:var(--ink-2)}
+.stat .v{font:800 32px/1.15 var(--display);margin:4px 0 10px}
+.bar{height:5px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:9px;transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.stat:nth-child(1) .v{color:var(--mint)}.stat:nth-child(1) i{background:var(--mint)}
+.stat:nth-child(2) .v{color:var(--violet)}.stat:nth-child(2) i{background:var(--violet)}
+.stat:nth-child(3) .v{color:var(--sky)}.stat:nth-child(3) i{background:var(--sky)}
+.stat:nth-child(4) .v{color:#67e8f9}.stat:nth-child(4) i{background:#67e8f9}
+
+/* repos */
+.repo-head{display:flex;justify-content:space-between;font:500 11.5px var(--mono);color:var(--ink-3);margin-bottom:12px}
+.repos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.repo{border-radius:20px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-height:138px;text-decoration:none;color:inherit}
+.repo-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.repo h4{font:600 14px var(--mono);color:var(--ink);word-break:break-all}
+.repo p{font-size:12px;color:var(--ink-2);line-height:1.45;flex:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lang{align-self:flex-start;font-size:11px;padding:2px 10px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18)}
+.repo-foot{font-size:11px;color:var(--ink-3)}
+.ring{width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:conic-gradient(var(--c) calc(var(--p)*1%),rgba(255,255,255,.14) 0)}
+.ring span{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:9.5px;font-weight:700;background:#0b1f1d;box-shadow:inset 0 1px 2px rgba(0,0,0,.5)}
+
+/* lists and chips */
+ul.plain{list-style:none;padding:0;display:grid;gap:9px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+ul.plain li{padding:11px 16px;border-radius:16px;font-size:14px;color:var(--ink-2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  font-size:13px;padding:6px 14px;border-radius:999px;color:var(--ink);
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.17);box-shadow:inset 0 1px 0 rgba(255,255,255,.3)
+}
+
+/* buttons */
+.btn{
+  appearance:none;cursor:pointer;display:inline-flex;align-items:center;gap:9px;
+  font:600 13.5px var(--text);color:var(--ink);text-decoration:none;
+  padding:10px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.3);
+  background:linear-gradient(180deg,rgba(94,234,212,.38),rgba(20,184,166,.2));
+  box-shadow:inset 0 1.5px 0 rgba(255,255,255,.6),0 6px 20px -6px rgba(20,184,166,.6);
+  transition:transform .15s,box-shadow .2s;
+}
+.btn:hover{box-shadow:inset 0 1.5px 0 rgba(255,255,255,.7),0 10px 28px -6px rgba(20,184,166,.8)}
+.btn:active{transform:scale(.97)}
+.btn[disabled]{opacity:.7;cursor:progress}
+.btn svg{width:16px;height:16px}
+.spin{animation:spin .9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.import-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:6px 0 4px}
+.status{font-size:12.5px;color:var(--ink-2);min-height:1.2em}
+.status.err{color:#fda4af}
+
+.visit{display:flex;justify-content:center;padding:22px}
+.contact a{color:var(--mint);text-decoration:none}
+.contact a:hover{text-decoration:underline}
+.outro{margin-top:30px;text-align:center;color:var(--ink-3);font-style:italic;font-size:14px}
+
+/* code view */
+.code{font:400 13px/1.75 var(--mono);border-radius:22px;padding:18px 0;overflow:auto}
+.ln{display:flex;padding:0 20px 0 0;white-space:pre-wrap}
+.ln em{flex:none;width:46px;text-align:right;padding-right:16px;font-style:normal;color:var(--ink-3);user-select:none}
+.ln span{flex:1;min-width:0;word-break:break-word}
+.c-h{color:var(--mint);font-weight:500}.c-b{color:#fcd34d}.c-l{color:var(--sky)}.c-i{color:var(--violet)}.c-m{color:var(--ink-3)}
+
+@media (max-width:680px){
+  body{padding:0}
+  .window{border-radius:0;height:100%}
+  .scroll{padding:18px 16px 32px}
+  .stat-grid{grid-template-columns:1fr 1fr}
+  .repos{grid-template-columns:1fr}
+  .dots,.path .sep,.path .fn{display:none}
+  .titlebar{gap:10px;padding:12px 14px}
+  .city-meta{position:static;margin-bottom:6px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="orb o4"></div></div>
+
+<main class="window glass" aria-label="README.md preview">
+  <header class="titlebar">
+    <div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
+    <svg class="gh" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+    <div class="path"><span class="mini-av" id="miniAv"></span><span class="fn"><span id="pathUser"></span></span><span class="sep">/</span><b>README.md</b></div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" id="tabPreview" aria-selected="true" aria-controls="viewPreview">Preview</button>
+      <button class="tab" role="tab" id="tabCode" aria-selected="false" aria-controls="viewCode">Code</button>
+    </div>
+    <span class="dots" aria-hidden="true">···</span>
+  </header>
+
+  <div class="scroll">
+    <section class="view" id="viewPreview" role="tabpanel" aria-labelledby="tabPreview"></section>
+    <section class="view" id="viewCode" role="tabpanel" aria-labelledby="tabCode" hidden></section>
+  </div>
+</main>
+
+<script>
+/* ---------- Data (edit here, Code tab and Preview follow) ---------- */
+const state = {
+  user: "Arian-Azar",
+  name: "Arian Azarnioshe",
+  role: "Computer Engineering Student | Backend Developer | Network Security Enthusiast",
+  pills: ["Python","HTML","CSS","JavaScript"],
+  stats: { stars: 8, contributions: 214, repos: 8, followers: 13 },
+  bio: [
+    "I'm a computer engineering student and backend developer interested in network security, Linux infrastructure, and secure software architecture.",
+    "I enjoy building reliable backend systems, working with network technologies, and exploring practical solutions in cybersecurity and infrastructure engineering."
+  ],
+  about: ["🎓 Computer Engineering Student","💻 Backend Development","🔐 Network & Application Security","🐧 Linux Administration","🌐 Network Infrastructure","⚙️ DevOps & Automation"],
+  skills: {
+    "Programming Languages": ["Python","Rust","c++","JavaScript","SQL"],
+    "Backend Development": ["Django","Django REST Framework","REST APIs","Authentication & Authorization","PostgreSQL","Redis"],
+    "Infrastructure & Systems": ["Linux","Red Hat","Debian","Kali, Arch","Docker","Nginx","Git & GitHub"],
+    "Networking & Security": ["Windows Server Administration","Linux System Administration","Network & Application Security","Network Security","Linux Hardening","JWT","RBAC","CI/CD"]
+  },
+  fromRepos: [],
+  learning: ["CCNP & Advanced Networking","Docker & DevOps"],
+  languages: ["Persian — Native","English — Learning"],
+  contact: [
+    ["GitHub","Arian-Azar","https://github.com/Arian-Azar"],
+    ["LinkedIn","Arian Azarnioshe","https://www.linkedin.com/in/arian-azarnioshe-a5228230a"],
+    ["Email","aryanazarnioshe@gmail.com","mailto:aryanazarnioshe@gmail.com"]
+  ],
+  outro: "Building secure systems. Learning continuously. Engineering the future.",
+  projects: [
+    { name:"WordToPDF-Converter", desc:"Batch Word to PDF Converter", lang:"Python", stars:2, pct:96, updated:"7mo ago", url:"https://github.com/Arian-Azar/WordToPDF-Converter" },
+    { name:"networkpredict-backend", desc:"Django REST API and Machine Learning Backend for NetworkPredict AI", lang:"Python", stars:1, pct:100, updated:"54d ago", url:"https://github.com/Arian-Azar/networkpredict-backend" },
+    { name:"SaaS-Restaurant-Menu", desc:"The SaaS Restaurant Menu project", lang:"Python", stars:1, pct:46, updated:"3mo ago", url:"https://github.com/Arian-Azar/SaaS-Restaurant-Menu" },
+    { name:"Gym-Restaurant", desc:"Menu Management System (Version 1 / MVP)", lang:"Python", stars:1, pct:59, updated:"5mo ago", url:"https://github.com/Arian-Azar/Gym-Restaurant" }
+  ]
+};
+const LANG_COLORS = { Python:"#3776ab", JavaScript:"#f1e05a", TypeScript:"#3178c6", HTML:"#e34c26", CSS:"#a78bfa", Rust:"#dea584", "C++":"#f34b7d", C:"#9aa0a6", Shell:"#89e051", Go:"#00add8", Java:"#e76f00", PHP:"#8892bf", Dockerfile:"#38bdf8" };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+
+/* ---------- Contribution city ---------- */
+function cityMarkup(){
+  let seed = 214;
+  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const W = 53, D = 7, s = 9;
+  const cells = [];
+  for (let i = 0; i < W; i++) for (let j = 0; j < D; j++){
+    const recent = i / W;
+    const on = i > 9 && rnd() < 0.02 + recent * recent * 0.2;
+    cells.push({ i, j, h: on ? Math.round(5 + rnd() * rnd() * 2.4 * 14 + recent * 8) : 0 });
+  }
+  cells.sort((a, b) => (a.i + a.j) - (b.i + b.j));
+  const ox = D * s + 4, oy = 70;
+  let out = "";
+  for (const c of cells){
+    const X = (c.i - c.j) * s + ox, Y = (c.i + c.j) * s * 0.5 + oy;
+    const d = (dy) => `${X},${Y-dy} ${X+s},${Y+s/2-dy} ${X},${Y+s-dy} ${X-s},${Y+s/2-dy}`;
+    if (!c.h){ out += `<polygon class="tile" points="${d(0)}"/>`; continue; }
+    out += `<polygon class="tile" points="${d(0)}"/>`
+      + `<polygon class="face-l" points="${X-s},${Y+s/2} ${X},${Y+s} ${X},${Y+s-c.h} ${X-s},${Y+s/2-c.h}"/>`
+      + `<polygon class="face-r" points="${X},${Y+s} ${X+s},${Y+s/2} ${X+s},${Y+s/2-c.h} ${X},${Y+s-c.h}"/>`
+      + `<polygon class="face-t" points="${d(c.h)}"/>`;
+  }
+  const w = (W + D) * s + 20, h = (W + D) * s * 0.5 + oy + 24;
+  return `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Isometric city of contributions, taller buildings mean more contributions">${out}</svg>`;
+}
+
+/* ---------- Preview ---------- */
+function relTime(iso){
+  const d = (Date.now() - new Date(iso)) / 864e5;
+  if (d < 1) return "today";
+  if (d < 60) return Math.floor(d) + "d ago";
+  if (d < 365) return Math.floor(d / 30) + "mo ago";
+  return Math.floor(d / 365) + "y ago";
+}
+const chips = (arr, fresh = []) => `<div class="chips">${arr.map(x => `<span class="chip${fresh.includes(x) ? " new" : ""}">${esc(x)}</span>`).join("")}</div>`;
+let fresh = [];
+
+function renderPreview(){
+  const S = state, st = S.stats, pct = v => Math.min(100, Math.max(6, v * 6));
+  const skillBlocks = Object.entries(S.skills).map(([k, v]) => `<h3 class="sub">${esc(k)}</h3>${chips(v, fresh)}`).join("");
+  const imported = S.fromRepos.length ? `<h3 class="sub">From repositories</h3>${chips(S.fromRepos, fresh)}` : "";
+  document.getElementById("viewPreview").innerHTML = `
+  <div class="card glass hero">
+    <div class="av" id="av">${esc(S.name.split(" ").map(w => w[0]).join("").slice(0,2))}</div>
+    <div class="hero-main">
+      <div class="handle">@${esc(S.user.toLowerCase())}</div>
+      <div class="name">${esc(S.name)}</div>
+      <div class="role">The Tech.</div>
+      <div class="pills">${S.pills.map(p => `<span class="pill${fresh.includes(p) ? " new" : ""}">${esc(p)}</span>`).join("")}</div>
+    </div>
+    <div class="total"><div class="n">${st.stars}</div><div class="l">Total stars</div></div>
+  </div>
+  <p class="lead"><strong>${esc(S.role)}</strong></p>
+  ${S.bio.map(p => `<p class="lead">${esc(p)}</p>`).join("")}
+
+  <h2 class="sec">The city I built this year</h2>
+  <div class="card glass city">
+    <div class="city-meta"><div class="t">Contribution city</div><div class="big">${st.contributions}</div><div class="t">contributions in the last year</div><div class="s">25 active days<br>Busiest day: 26</div></div>
+    ${cityMarkup()}
+  </div>
+  <div class="city-foot">Every building is a day; taller means more contributions.</div>
+
+  <h2 class="sec">Population</h2>
+  <div class="card glass">
+    <div class="stat-grid">
+      <div class="stat glass"><div class="k">Stars</div><div class="v">${st.stars}</div><div class="bar"><i style="width:${pct(st.stars)}%"></i></div></div>
+      <div class="stat glass"><div class="k">Contributions</div><div class="v">${st.contributions}</div><div class="bar"><i style="width:${Math.min(100, st.contributions / 3)}%"></i></div></div>
+      <div class="stat glass"><div class="k">Repos</div><div class="v">${st.repos}</div><div class="bar"><i style="width:${pct(st.repos)}%"></i></div></div>
+      <div class="stat glass"><div class="k">Followers</div><div class="v">${st.followers}</div><div class="bar"><i style="width:${pct(st.followers)}%"></i></div></div>
+    </div>
+  </div>
+
+  <h2 class="sec">Landmarks</h2>
+  <div class="card glass">
+    <div class="repo-head"><span>projects.list --all</span><span>${S.projects.length} projects</span></div>
+    <div class="repos">${S.projects.map(p => `
+      <a class="repo glass" href="${esc(p.url)}" target="_blank" rel="noopener">
+        <div class="repo-top"><h4>${esc(p.name)}</h4>
+          <div class="ring" style="--c:${LANG_COLORS[p.lang] || "#5eead4"};--p:${p.pct}"><span>${p.pct}%</span></div></div>
+        <p>${esc(p.desc || "No description")}</p>
+        <span class="lang">${esc(p.lang || "Other")}</span>
+        <div class="repo-foot">★ ${p.stars} &nbsp; updated ${esc(p.updated)}</div>
+      </a>`).join("")}</div>
+  </div>
+
+  <h2 class="sec">About Me</h2>
+  <ul class="plain">${S.about.map(a => `<li class="glass">${esc(a)}</li>`).join("")}</ul>
+
+  <h2 class="sec">Technical Skills</h2>
+  <div class="import-row">
+    <button class="btn" id="importBtn" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+      Import from repositories
+    </button>
+    <span class="status" id="status" role="status" aria-live="polite">Reads public repos of ${esc(S.user)} on GitHub.</span>
+  </div>
+  ${skillBlocks}${imported}
+
+  <h2 class="sec">Currently Learning</h2>
+  ${chips(S.learning)}
+
+  <h2 class="sec">Languages</h2>
+  ${chips(S.languages)}
+
+  <h2 class="sec">Contact</h2>
+  <ul class="plain contact">${S.contact.map(([k, label, href]) => `<li class="glass"><strong>${esc(k)}:</strong> <a href="${esc(href)}" target="_blank" rel="noopener">${esc(label)}</a></li>`).join("")}</ul>
+  <div class="card glass visit" style="margin-top:16px"><a class="btn" href="https://github.com/${esc(S.user)}" target="_blank" rel="noopener">GitHub @${esc(S.user.toLowerCase())}</a></div>
+  <p class="outro">${esc(S.outro)}</p>`;
+
+  document.getElementById("importBtn").addEventListener("click", importFromRepos);
+  loadAvatar();
+}
+
+/* ---------- Code (markdown source, built from the same data) ---------- */
+function toMarkdown(){
+  const S = state, L = [];
+  const list = a => a.map(x => `- ${x}`);
+  L.push(`# ${S.name}`, "", `**${S.role}**`, "", ...S.bio.flatMap(p => [p, ""]), "---", "", "## About Me", "", ...list(S.about), "", "---", "", "## Technical Skills", "");
+  for (const [k, v] of Object.entries(S.skills)) L.push(`### ${k}`, ...list(v), "");
+  if (S.fromRepos.length) L.push("### From repositories", ...list(S.fromRepos), "");
+  L.push("---", "", "## Currently Learning", "", ...list(S.learning), "", "---", "", "## Languages", "", ...list(S.languages), "", "---", "", "## Contact", "",
+    ...S.contact.map(([k, l, h]) => `- **${k}:** [${l}](${h})`), "", "---", "", `*${S.outro}*`);
+  return L;
+}
+function hl(line){
+  let t = esc(line);
+  if (/^#{1,6} /.test(line)) return `<span class="c-h">${t}</span>`;
+  if (/^---$/.test(line)) return `<span class="c-m">${t}</span>`;
+  t = t.replace(/\*\*(.+?)\*\*/g, '<span class="c-b">**$1**</span>')
+       .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<span class="c-l">[$1]($2)</span>')
+       .replace(/^\*(.+)\*$/, '<span class="c-i">*$1*</span>')
+       .replace(/^- /, '<span class="c-m">- </span>');
+  return t;
+}
+function renderCode(){
+  document.getElementById("viewCode").innerHTML = `<div class="code glass">${toMarkdown().map((l, i) => `<div class="ln"><em>${i + 1}</em><span>${hl(l) || "&nbsp;"}</span></div>`).join("")}</div>`;
+}
+
+/* ---------- Avatar ---------- */
+function loadAvatar(){
+  const img = new Image();
+  img.onload = () => {
+    const u = `url("${img.src}")`;
+    const av = document.getElementById("av"); if (av){ av.style.backgroundImage = u; av.textContent = ""; }
+    document.getElementById("miniAv").style.backgroundImage = u;
+  };
+  img.src = `https://github.com/${state.user}.png?size=200`;
+}
+
+/* ---------- Import from GitHub ---------- */
+async function importFromRepos(){
+  const btn = document.getElementById("importBtn"), status = document.getElementById("status");
+  const label = btn.innerHTML;
+  btn.disabled = true;
+  btn.innerHTML = `<svg class="spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M21 12a9 9 0 11-6.2-8.55"/></svg> Reading repositories`;
+  status.className = "status"; status.textContent = "";
+  try {
+    const [uRes, rRes] = await Promise.all([
+      fetch(`https://api.github.com/users/${state.user}`),
+      fetch(`https://api.github.com/users/${state.user}/repos?per_page=100&sort=pushed`)
+    ]);
+    if (uRes.status === 403 || rRes.status === 403) throw new Error("GitHub rate limit reached. Try again in a few minutes.");
+    if (!uRes.ok || !rRes.ok) throw new Error(`GitHub returned ${uRes.status === 200 ? rRes.status : uRes.status}.`);
+    const user = await uRes.json(), all = await rRes.json();
+    const repos = all.filter(r => !r.fork);
+    if (!repos.length) throw new Error("No public repositories found.");
+
+    const known = new Set(Object.values(state.skills).flat().concat(state.pills).map(x => x.toLowerCase()));
+    const langCount = {};
+    repos.forEach(r => r.language && (langCount[r.language] = (langCount[r.language] || 0) + 1));
+    const langs = Object.keys(langCount).sort((a, b) => langCount[b] - langCount[a]);
+    const topics = [...new Set(repos.flatMap(r => r.topics || []))];
+
+    fresh = [];
+    const newLangs = langs.filter(l => !known.has(l.toLowerCase()) && !(l === "C++" && known.has("c++")));
+    state.skills["Programming Languages"].push(...newLangs);
+    const niceTopic = t => t.split("-").map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
+    const newTopics = topics.map(niceTopic).filter(t => !known.has(t.toLowerCase()) && !state.fromRepos.includes(t));
+    state.fromRepos.push(...newTopics);
+    fresh = [...newLangs, ...newTopics];
+
+    state.pills = [...new Set([...state.pills, ...langs.slice(0, 4)])].slice(0, 5);
+    state.stats.repos = user.public_repos;
+    state.stats.followers = user.followers;
+    state.stats.stars = repos.reduce((n, r) => n + r.stargazers_count, 0);
+    state.projects = repos.slice(0, 4).map(r => ({
+      name: r.name, desc: r.description || "", lang: r.language || "Other", stars: r.stargazers_count,
+      pct: 100, updated: relTime(r.pushed_at), url: r.html_url
+    }));
+
+    renderPreview(); renderCode();
+    const s2 = document.getElementById("status");
+    s2.textContent = `Imported ${repos.length} ${repos.length === 1 ? 'repository' : 'repositories'}: ${newLangs.length} new ${newLangs.length === 1 ? 'language' : 'languages'}, ${newTopics.length} new ${newTopics.length === 1 ? 'topic' : 'topics'}.`;
+    document.getElementById("importBtn").scrollIntoView({ block: "center", behavior: "smooth" });
+  } catch (e){
+    btn.disabled = false; btn.innerHTML = label;
+    status.className = "status err";
+    status.textContent = (e instanceof TypeError)
+      ? "Could not reach GitHub. Check your connection, or open this file from your own computer or site, not a sandboxed preview."
+      : e.message;
+  }
+}
+
+/* ---------- Tabs ---------- */
+function setTab(which){
+  const code = which === "code";
+  document.getElementById("viewPreview").hidden = code;
+  document.getElementById("viewCode").hidden = !code;
+  document.getElementById("tabPreview").setAttribute("aria-selected", String(!code));
+  document.getElementById("tabCode").setAttribute("aria-selected", String(code));
+  document.querySelector(".scroll").scrollTo({ top: 0 });
+}
+document.getElementById("tabPreview").onclick = () => setTab("preview");
+document.getElementById("tabCode").onclick = () => setTab("code");
+
+document.getElementById("pathUser").textContent = state.user.toLowerCase();
+renderPreview(); renderCode();
+</script>
+</body>
+</html>
