@@ -38,7 +38,7 @@ jobs:
           YEAR: ${{ steps.years.outputs.current }}
         run: |
           curl -fLsS --retry 3 --retry-delay 5 \
-          "https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=Arian2i&year=${YEAR}&theme=custom&colors=0b1714,0b3b32,087f68,10b99a,79f2d0&width=1200&height=700&stats=true&credit=true" \
+          "https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=Arian-Azar&year=${YEAR}&theme=custom&colors=0b1714,0b3b32,087f68,10b99a,79f2d0&width=1200&height=700&stats=true&credit=true" \
           -o assets/contributions-current.svg
 
       - name: Generate previous year city
@@ -46,9 +46,9 @@ jobs:
           YEAR: ${{ steps.years.outputs.previous }}
         run: |
           curl -fLsS --retry 3 --retry-delay 5 \
-          "https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=Arian2i&year=${YEAR}&theme=custom&colors=0b1714,0b3b32,087f68,10b99a,79f2d0&width=1200&height=700&stats=true&credit=true" \
+          "https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=Arian-Azar&year=${YEAR}&theme=custom&colors=0b1714,0b3b32,087f68,10b99a,79f2d0&width=1200&height=700&stats=true&credit=true" \
           -o assets/contributions-previous.svg
-
+          
       - name: Update README year labels
         env:
           CURRENT_YEAR: ${{ steps.years.outputs.current }}
